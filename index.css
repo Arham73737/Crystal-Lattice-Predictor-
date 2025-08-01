@@ -1,0 +1,194 @@
+/* Global Styling */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  overflow: hidden;
+}
+
+/* Main container */
+.main {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-image: url("Lattice structure BG.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(4px);
+}
+
+/* Title Section */
+.title-section {
+  margin-bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.title-box {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 30px;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 18px;
+  max-width: 90%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  letter-spacing: 1.2px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Content Section */
+.content-section {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 50px 40px;
+  margin: 10px;
+  border-radius: 25px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(12px);
+  width: 100%;
+  transition: all 0.4s ease;
+}
+
+/* Input Section */
+.input-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.input-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-div input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+}
+
+.input-div input::placeholder {
+  color: #ccc;
+}
+
+.input-div input:focus {
+  border-color: #72e3f3;
+  background-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px #72e3f3b9;
+}
+
+/* Button Section */
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.button1, .button2, .button3, .button4 {
+  flex: 1;
+  min-width: 140px;
+  max-width: 230px;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  color: #fff;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.button1 {
+  background: linear-gradient(135deg, #ffe259, #ffa751);
+}
+.button2 {
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+}
+.button3 {
+  background: linear-gradient(135deg, #fa709a, #fee140);
+}
+.button4 {
+  background: linear-gradient(135deg, #30cfd0, #330867);
+}
+
+.button1:hover,
+.button2:hover,
+.button3:hover,
+.button4:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+/* Check Button */
+.check-btn {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #3a6073, #16222a);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 30px;
+}
+
+.check-btn:hover {
+  background: linear-gradient(135deg, #16222a, #3a6073);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title-box, .container {
+    max-width: 95%;
+  }
+
+  .input-section {
+    grid-template-columns: 1fr;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

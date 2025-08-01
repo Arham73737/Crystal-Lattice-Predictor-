@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lattice Structure Predictor</title>
+  <link rel="stylesheet" href="Fitst.css">
+</head>
+<body>
+  <div class="main">
+    <!-- Title Section -->
+    <div class="title-section">
+      <div class="title-box">
+        <h1>Lattice Structure Predictor</h1>
+      </div>
+    </div>
+
+    <!-- Content Section -->
+    <div class="content-section">
+      <div class="container">
+        <div class="input-section">
+          <div class="input-div">
+            <input type="text" id="cationic-radius" placeholder="Enter Cationic Radius (in PikoMeter)">
+          </div>
+          <div class="input-div">
+            <input type="text" id="anionic-radius" placeholder="Enter Anionic Radius (in PikoMeter)">
+          </div>
+          <div class="input-div">
+            <input type="text" id="force-attraction" placeholder="Enter Force of Attraction (in 10^-9)">
+          </div>
+          <div class="input-div">
+            <input type="text" id="electronegativity" placeholder="Enter Electronegativity">
+          </div>
+          <div class="input-div">
+            <input type="text" id="valency-a" placeholder="Enter Valency of Element A">
+          </div>
+          <div class="input-div">
+            <input type="text" id="valency-b" placeholder="Enter Valency of Element B">
+          </div>
+          <div class="input-div">
+            <input type="text" id="ionic-ratio" placeholder="Enter Ionic Ratio">
+          </div>
+        </div>
+        <a href="third.html"><button class="check-btn" onclick="checkLattice()">Check</button></a> 
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

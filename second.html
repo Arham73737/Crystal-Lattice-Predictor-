@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lattice Structure Predictor</title>
+  <link rel="stylesheet" href="Second.css">
+</head>
+<body>
+  <div class="main">
+    <!-- Title Section -->
+    <div class="title-section">
+      <div class="title-box">
+        <h1>Lattice Structure Predictor</h1>
+      </div>
+    </div>
+
+    <!-- Content Section -->
+    <div class="content-section">
+      <div class="container">
+        <div class="input-section">
+          <div class="input-div">
+            <input type="text" id="valency-A" placeholder="valency of A">
+          </div>
+          <div class="input-div">
+            <input type="text" id="valency-B" placeholder="valency of B">
+          </div>
+          <div class="input-div">
+            <input type="text" id="Ionicradius-A" placeholder="A cation radius with 12 fold ">
+          </div>
+          <div class="input-div">
+            <input type="text" id="Ionicradius-B" placeholder="A cation radius with 6 fold">
+          </div>
+          <div class="input-div">
+            <input type="text" id="electronegativity A" placeholder="electronegativity value of A cation">
+          </div>
+          <div class="input-div">
+            <input type="text" id="electronegativity B" placeholder="electronegativity value of B cation">
+          </div>
+          <div class="input-div">
+            <input type="text" id="B cation" placeholder="B cation radius with 6 fold">
+          </div>
+          <div class="input-div">
+          <input type="text" id="bond-A" placeholder="Enter bond length of A cation with O atom ">
+        </div>
+        <div class="input-div">
+          <input type="text" id="bond-B" placeholder="Enter bond length of B cation with O atom ">
+        </div>
+        <div class="input-div">
+          <input type="text" id="force-attraction" placeholder="Enter Force of Attraction (in 10^-9)">
+        </div>
+        <div class="input-div">
+          <input type="text" id="energy" placeholder="enter change in energy">
+        </div>
+        <div class="input-div">
+          <input type="text" id="goldsmith " placeholder="Enter goldsmith tolerance factor  ">
+        </div>
+        <div class="input-div">
+          <input type="text" id="Tolerance" placeholder="Enter new Tolerance factor">
+        </div>
+        <div class="input-div">
+          <input type="text" id="Octahedral" placeholder="Enter Octahedral Factor ">
+        </div>
+        </div>
+       <a href="third.html"> <button class="check-btn" onclick="checkLattice()">Check</button></a>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
